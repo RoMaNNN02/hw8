@@ -19,7 +19,21 @@ const cards = [
   "Карточка-4",
   "Карточка-5",
 ];
-cards.splice(cards.indexOf("Карточка-2"), 1);
-// cards.splice(cards.indexOf("Карточка-4"), 0,"Карточка-6");
-// cards.splice(cards.indexOf("Карточка-1"), 1, "Кврточка-6");
+
+// const cardToRemove = "Карточка-3";
+// const indexOfCardToRemove = cards.indexOf(cardToRemove);
+// cards.splice(indexOfCardToRemove, 1);
+
+// const cardToAdd = "Карточка-6";
+// const indexOfLastCard = cards.indexOf("Карточка-5");
+// cards.splice(indexOfLastCard + 1, 0, cardToAdd);
+
+// const cardToAdd = "Карточка-6";
+// const indexOfLastCard = cards.length;
+// cards.splice(indexOfLastCard + 1, 0, cardToAdd);
+//тут два способи
+
+const cardToUpdate = "Карточка-4";
+const indexOfCardToUpdate = cards.indexOf(cardToUpdate);
+cards.splice(indexOfCardToUpdate, 1, "Карточка-4 but updated");
 console.log(cards);
